@@ -9,7 +9,7 @@ Red Hat's official **Automation Code Assistant** (formerly Ansible Lightspeed) n
 ### Red Hat's Official Solution Includes:
 
 ✅ **BYOM (Bring Your Own Model)** - Available since December 2025  
-✅ **Self-Hosted Option** - Use [ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service)  
+✅ **Self-Hosted Option** - ansible-ai-connect-service ([github.com/ansible/ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service))  
 ✅ **Built-in Validation** - ansible-lint post-processing (commercial users)  
 ✅ **Event-Driven Integration** - Works with AAP workflows and EDA  
 ✅ **Multiple LLM Backends** - Google Gemini, IBM watsonx, custom OpenAI-compatible models, local Ollama  
@@ -23,9 +23,9 @@ Red Hat's official **Automation Code Assistant** (formerly Ansible Lightspeed) n
 
 **Use Red Hat Automation Code Assistant + RHEL AI**
 
-- **Product Page**: [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible)
-- **Self-Hosted Backend**: [ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service)
-- **AIOps Guide**: [Event-Driven AIOps with Ansible](https://ansible-tmm.github.io/solution-guides/README-AIOps.html)
+- **Product Page**: Red Hat Ansible Automation Platform ([redhat.com/ansible](https://www.redhat.com/en/technologies/management/ansible))
+- **Self-Hosted Backend**: ansible-ai-connect-service ([github.com/ansible/ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service))
+- **AIOps Guide**: Event-Driven AIOps with Ansible ([ansible-tmm.github.io/solution-guides/README-AIOps.html](https://ansible-tmm.github.io/solution-guides/README-AIOps.html))
 - **RHEL AI**: For on-premises LLM deployment with InstructLab
 
 **Setup:**
@@ -80,17 +80,17 @@ The complete project code is preserved in:
 Thank you to everyone who showed interest in this project! The concepts explored here align with Red Hat's direction, validating the approach.
 
 If you're interested in contributing to Ansible AI capabilities, consider:
-- [ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service) - Main backend service
-- [vscode-ansible](https://github.com/ansible/vscode-ansible) - VS Code extension
-- [ansible-lint](https://github.com/ansible/ansible-lint) - Validation engine
+- ansible-ai-connect-service ([github.com/ansible/ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service)) - Main backend service
+- vscode-ansible ([github.com/ansible/vscode-ansible](https://github.com/ansible/vscode-ansible)) - VS Code extension
+- ansible-lint ([github.com/ansible/ansible-lint](https://github.com/ansible/ansible-lint)) - Validation engine
 
 ---
 
 ## Questions?
 
-- **Red Hat Automation Code Assistant**: [Product Documentation](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform)
-- **Self-Hosting Guide**: [ansible-ai-connect-service README](https://github.com/ansible/ansible-ai-connect-service/blob/main/README.md)
-- **AIOps Integration**: [Solution Guide](https://ansible-tmm.github.io/solution-guides/README-AIOps.html)
+- **Red Hat Automation Code Assistant**: Product Documentation ([docs.redhat.com/ansible](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform))
+- **Self-Hosting Guide**: ansible-ai-connect-service README ([github.com/ansible/ansible-ai-connect-service](https://github.com/ansible/ansible-ai-connect-service/blob/main/README.md))
+- **AIOps Integration**: Solution Guide ([ansible-tmm.github.io/solution-guides/README-AIOps.html](https://ansible-tmm.github.io/solution-guides/README-AIOps.html))
 
 ---
 
